@@ -1,5 +1,17 @@
 [
   {
+    "id": "openbot-all-in-one-handbook",
+    "title": "คู่มือการใช้งาน OpenBot ฉบับสมบูรณ์ (All-in-One Handbook)",
+    "author": "Puktiwit Yoosook",
+    "category": "คู่มือ",
+    "published_at": "2026-11-28",
+    "description": "คู่มือ OpenBot ตั้งแต่แนวคิดพื้นฐาน ฟังก์ชันการทำงาน การตั้งค่าความปลอดภัย และโครงสร้างไฟล์ ไปจนถึงชุดคำสั่งสำเร็จรูป Prompts & Workflows",
+    "pdf": "library/pdfs/cd2d458f28792a1e10aa6f1652652701.pdf",
+    "cover": "library/covers/cf6a8a58c579722b594d419a51de8dea.webp",
+    "published": true,
+    "sort_order": 2
+  },
+  {
     "id": "ipad-iphone-user-october-2010",
     "title": "iPad & iPhone User – October 2010",
     "author": "iPad & iPhone User – October 2010",
